@@ -1,4 +1,4 @@
-name: Pure Spaces Ultimate CI (Bare Metal Edition)
+name: Pure Spaces ultimate CI (Bare Metal Edition)
 on: [push, workflow_dispatch]
 permissions:
   contents: write
